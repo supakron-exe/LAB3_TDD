@@ -14,3 +14,13 @@ Semester 2/2569
 Student ID: 673380267-4
 Branch: Natchapol_2674
 I am responsible for: Buzz
+
+---
+
+Author: ณภัทร อรัญพูล
+My personal quote: (10 มีกี่อย่าง)
+Don't wait for something outside of yourself to make your dream comes true.
+Semester 2/2569
+Student ID: 673380036-3
+Branch: Napat_0363
+I am responsible for: FizzBuzz
