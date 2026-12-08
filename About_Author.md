@@ -17,7 +17,7 @@ I am responsible for: Buzz
 
 ---
 
-AAuthor: ณภัทร อรัญพูล
+Author: ณภัทร อรัญพูล
 My personal quote: (10 มีกี่อย่าง)
 Don't wait for something outside of yourself to make your dream comes true.
 Semester 2/2569
