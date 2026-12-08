@@ -21,4 +21,11 @@ public class FizzBuzzTest {
         assertEquals("Buzz", FizzBuzz.convert(10));
         assertEquals("Buzz", FizzBuzz.convert(20));
     }
+    
+    @Test
+    void returnsFizzBuzzForMultiplesOf15() {
+        assertEquals("FizzBuzz", FizzBuzz.convert(15));
+        assertEquals("FizzBuzz", FizzBuzz.convert(30));
+        assertEquals("FizzBuzz", FizzBuzz.convert(45));
+    }
 }
